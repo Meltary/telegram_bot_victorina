@@ -1,0 +1,212 @@
+[
+  {
+    "q": "Сколько клеток на стандартной шахматной доске?",
+    "options": [
+      "81",
+      "64",
+      "100"
+    ],
+    "answer": 1,
+    "image": "https://cf.geekdo-images.com/0_RWFMNapgr5yCrdhvGi_Q__opengraph/img/K7-MKIaTowM-QZjFCzpMbuO38pI=/0x18:6478x3419/fit-in/1200x630/filters:strip_icc()/pic8785991.jpg"
+  },
+  {
+    "q": "Какая фигура в шахматах ходит по диагонали?",
+    "options": [
+      "Слон",
+      "Ладья",
+      "Конь"
+    ],
+    "answer": 0,
+    "image": "https://cf.geekdo-images.com/0_RWFMNapgr5yCrdhvGi_Q__opengraph/img/K7-MKIaTowM-QZjFCzpMbuO38pI=/0x18:6478x3419/fit-in/1200x630/filters:strip_icc()/pic8785991.jpg"
+  },
+  {
+    "q": "Какая карта в UNO пропускает ход?",
+    "options": [
+      "Skip",
+      "Reverse",
+      "Wild"
+    ],
+    "answer": 0,
+    "image": "https://cf.geekdo-images.com/-DHiHBBSnvaLu0Do8CIykQ__opengraph/img/VqU1bw6UyrTCFQ3L7NSZf_-3mqg=/0x37:336x214/fit-in/1200x630/filters:strip_icc()/pic8204165.jpg"
+  },
+  {
+    "q": "Сколько очков нужно для победы в King of Tokyo?",
+    "options": [
+      "30",
+      "10",
+      "20"
+    ],
+    "answer": 2,
+    "image": "https://cf.geekdo-images.com/m_RzXpHURC0_xLkvRSR_sw__opengraph/img/XEeiCSJtqDcgAnixqvDQHymVM6I=/0x436:2000x1486/fit-in/1200x630/filters:strip_icc()/pic3043734.jpg"
+  },
+  {
+    "q": "Как называется сбор плиток в Azul?",
+    "options": [
+      "Лото",
+      "Пазл",
+      "Мозаика"
+    ],
+    "answer": 2,
+    "image": "https://cf.geekdo-images.com/aPSHJO0d0XOpQR5X-wJonw__opengraph/img/GTh-yulWnESVPYn9bA9nxoaLM1M=/0x340:1500x1127/fit-in/1200x630/filters:strip_icc()/pic6973671.png"
+  },
+  {
+    "q": "Какой ресурс в Catan нужен для дорог?",
+    "options": [
+      "Дерево и кирпич",
+      "Руда и дерево",
+      "Металл и руда"
+    ],
+    "answer": 0,
+    "image": "https://cf.geekdo-images.com/PyUol9QxBnZQCJqZI6bmSA__opengraph/img/kTw0QTCL_8_gDXf_OfYlpi8QJWg=/0x0:1857x975/fit-in/1200x630/filters:strip_icc()/pic8632666.png"
+  },
+  {
+    "q": "В Splendor золото используется как...",
+    "options": [
+      "Штраф",
+      "Победные очки",
+      "Джокер"
+    ],
+    "answer": 2,
+    "image": "https://cf.geekdo-images.com/vNFe4JkhKAERzi4T0Ntwpw__opengraph/img/XUU2V5E1OJxRo6h99cheCycsDLA=/0x0:2536x1331/fit-in/1200x630/filters:strip_icc()/pic8234167.png"
+  },
+  {
+    "q": "В Ticket to Ride локомотив — это...",
+    "options": [
+      "Двойная длина пути",
+      "Джокер-вагон",
+      "Штрафная карта"
+    ],
+    "answer": 1,
+    "image": "https://cf.geekdo-images.com/kdWYkW-7AqG63HhqPL6ekA__opengraph/img/dQRVo1f0UIX-QxlmItn6syEn1a4=/0x0:1500x788/fit-in/1200x630/filters:strip_icc()/pic8937637.jpg"
+  },
+  {
+    "q": "Что делает ведущий в Dixit?",
+    "options": [    
+      "Бросает кубик",
+      "Дает подсказку к своей карте",
+      "Делит карты поровну"
+    ],
+    "answer": 1,
+    "image": "https://cf.geekdo-images.com/J0PlHArkZDJ57H-brXW2Fw__opengraph/img/WDuER7xqK418ih7wBPlaXzS8lhg=/0x0:3271x1717/fit-in/1200x630/filters:strip_icc()/pic6738336.jpg"
+  },
+  {
+    "q": "В Codenames чего нужно избегать?",
+    "options": [
+      "Слова-убийцы",
+      "Дубли слов",
+      "Числа на карточках"
+    ],
+    "answer": 0,
+    "image": "https://cf.geekdo-images.com/nC6ifPCDnAItwoKSKXVrnw__opengraph/img/a-o7v0YkRyRVid6iCqqsA5CwIsY=/0x0:1906x1001/fit-in/1200x630/filters:strip_icc()/pic8907965.jpg"
+  },
+  {
+    "q": "В Pandemic команда проигрывает при...",
+    "options": [
+      "Потере базы",
+      "Неудачной карте",
+      "8 вспышках"
+    ],
+    "answer": 2,
+    "image": "https://cf.geekdo-images.com/S3ybV1LAp-8SnHIXLLjVqA__opengraph/img/fNu5AeI1nPD73l9_KNPEurNwBuI=/0x655:976x1167/fit-in/1200x630/filters:strip_icc()/pic1534148.jpg"
+  },
+  {
+    "q": "В Carcassonne очки дают ...",
+    "options": [
+      "Города, дороги, монастыри и поля",
+      "Дороги и поля",
+      "Города и деревни"
+    ],
+    "answer": 0,
+    "image": "https://cf.geekdo-images.com/okM0dq_bEXnbyQTOvHfwRA__opengraph/img/_etv3Vtk4LjuLY6a7Y2vN3-DNSg=/0x0:1812x951/fit-in/1200x630/filters:strip_icc()/pic6544250.png"
+  },
+  {
+    "q": "Gloomhaven — это...",
+    "options": [
+      "Абстракт",
+      "Пати-игра",
+      "Тактическое приключение-кампания"
+    ],
+    "answer": 2,
+    "image": "https://cf.geekdo-images.com/sZYp_3BTDGjh2unaZfZmuA__opengraph/img/dCW_XJo_64ZlKvVflRgT-W2ZK8c=/0x0:3500x1838/fit-in/1200x630/filters:strip_icc()/pic2437871.jpg"
+  },
+  {
+    "q": "В Scythe игроки используют...",
+    "options": [
+      "Мехов и контроль территорий",
+      "Карты и кости",
+      "Только карты"
+    ],
+    "answer": 0,
+    "image": "https://cf.geekdo-images.com/7k_nOxpO9OGIjhLq2BUZdA__opengraph/img/10P2KjknnofwYAqlJkBUXpz0I40=/0x0:4259x2236/fit-in/1200x630/filters:strip_icc()/pic3163924.jpg"
+  },
+  {
+    "q": "Главная цель в Terraforming Mars —",
+    "options": [
+      "Набрать 100 очков",
+      "Развивать проекты терраформинга",
+      "Захватить столицу"
+    ],
+    "answer": 1,
+    "image": "https://cf.geekdo-images.com/wg9oOLcsKvDesSUdZQ4rxw__opengraph/img/_V1SiXfiWKPumwUOhTsU24zjaKw=/0x708:1500x1495/fit-in/1200x630/filters:strip_icc()/pic3536616.jpg"
+  },
+  {
+    "q": "7 Wonders известна механикой...",
+    "options": [
+      "Мемори",
+      "Аукцион",
+      "Драфт"
+    ],
+    "answer": 2,
+    "image": "https://cf.geekdo-images.com/35h9Za_JvMMMtx_92kT0Jg__opengraph/img/BmRmztLi9oOHk_SGGtRRxBZX0oY=/0x0:1440x756/fit-in/1200x630/filters:strip_icc()/pic7149798.jpg"
+  },
+  {
+    "q": "Root — это",
+    "options": [
+      "Асимметричная война в лесу",
+      "Чистая абстракция",
+      "Кооператив с предателем"
+    ],
+    "answer": 0,
+    "image": "https://cf.geekdo-images.com/JUAUWaVUzeBgzirhZNmHHw__opengraph/img/lnl-mnvbEge_7gtTD-sCxoI5NhY=/0x170:2048x1245/fit-in/1200x630/filters:strip_icc()/pic4254509.jpg"
+  },
+  {
+    "q": "Spirit Island — это кооператив о...",
+    "options": [
+      "Исландии",
+      "Защите острова духами",
+      "Войне"
+    ],
+    "answer": 1,
+    "image": "https://cf.geekdo-images.com/kjCm4ZvPjIZxS-mYgSPy1g__opengraph/img/QryNeb0O2AHNe521HAsddL3E8Wg=/0x0:1680x882/fit-in/1200x630/filters:strip_icc()/pic7013651.jpg"
+  },
+  {
+    "q": "Patchwork рассчитан на",
+    "options": [
+      "2-4 игроков",
+      "1 игрока",
+      "2 игроков"
+    ],
+    "answer": 2,
+    "image": "https://cf.geekdo-images.com/RDOwMRBnIb3Ehl6GyXj9xg__opengraph/img/qBR6U9r5b69OKV7Lc47g0Q-clJ8=/0x0:600x315/fit-in/1200x630/filters:strip_icc()/pic8669620.jpg"
+  },
+  {
+    "q": "В Kingdomino короны на тайлах...",
+    "options": [
+      "Умножают площадь области",
+      "Дают скидку",
+      "Дают карты"
+    ],
+    "answer": 0,
+    "image": "https://cf.geekdo-images.com/c0m3gwZTcfKoLI63ASio8g__opengraph/img/BL8ZCeOgbkf7K8QksF2bSgTRuDQ=/0x0:2362x1240/fit-in/1200x630/filters:strip_icc()/pic8443569.png"
+  },
+  {
+    "q": "Everdell славится...",
+    "options": [
+      "миниатюрами танков",
+      "Деревянным деревом",
+      "Реал-тайм механикой"
+    ],
+    "answer": 1,
+    "image": "https://cf.geekdo-images.com/fjE7V5LNq31yVEW_yuqI-Q__opengraph/img/LaoNUvWBEx8UQuHyXjStN_0wwL8=/0x42:1600x882/fit-in/1200x630/filters:strip_icc()/pic3918905.png"
+  }
+]
